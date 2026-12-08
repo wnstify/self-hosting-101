@@ -10,7 +10,7 @@ services:
       options:
         max-size: 10m
         max-file: '3'
-    image: ${POSTGRES_IMAGE:-dhi.io/postgres:18.6-alpine3.24@sha256:d23585213fe835f109c6c74e68679c9c96fe6d3debe569b6c0fc89dc7f2977d0}
+    image: ${POSTGRES_IMAGE:-dhi.io/postgres:18.7-alpine3.24@sha256:3684cb616b3c12be007e9f9f8041cfad964fa0d90c522b72a40e4bb462fb9d9c}
     user: ${POSTGRES_UID:-70}:${POSTGRES_GID:-70}
     environment:
       POSTGRES_USER: postgres
@@ -53,7 +53,7 @@ services:
       options:
         max-size: 10m
         max-file: '3'
-    image: ${POSTGRES_IMAGE:-dhi.io/postgres:18.6-alpine3.24@sha256:d23585213fe835f109c6c74e68679c9c96fe6d3debe569b6c0fc89dc7f2977d0}
+    image: ${POSTGRES_IMAGE:-dhi.io/postgres:18.7-alpine3.24@sha256:3684cb616b3c12be007e9f9f8041cfad964fa0d90c522b72a40e4bb462fb9d9c}
     user: ${POSTGRES_UID:-70}:${POSTGRES_GID:-70}
     read_only: true
     tmpfs:
@@ -100,7 +100,7 @@ services:
       options:
         max-size: 10m
         max-file: '3'
-    image: ${REDIS_IMAGE:-dhi.io/redis:8.6.6-alpine3.24@sha256:cb9af3bcc8ef8bba975242aba5a96d3307977380e1ef687b66aa9ff86477818d}
+    image: ${REDIS_IMAGE:-dhi.io/redis:8.12.1-alpine3.24@sha256:0cce1e396d8ac832586948e83cb0a49183785d860b72b1d119bc966f25b0184e}
     user: ${REDIS_UID:-65532}:${REDIS_GID:-65532}
     read_only: true
     command:
@@ -141,7 +141,7 @@ services:
       options:
         max-size: 10m
         max-file: '3'
-    image: ${NOCODB_IMAGE:-nocodb/nocodb:2026.08.1@sha256:2aacc3c704d4f74b27e2a39ac838ac9019c0b008bbbfff673b541a3a75ee1579}
+    image: ${NOCODB_IMAGE:-nocodb/nocodb:2026.11.0@sha256:f843d5aa8daa3bf6556a2e5ef210658af1b3c2103fba59010fb000cbdb770759}
     user: 1000:1000
     read_only: true
     tmpfs:
@@ -198,7 +198,7 @@ services:
       options:
         max-size: 10m
         max-file: '3'
-    image: ${NOCODB_IMAGE:-nocodb/nocodb:2026.08.1@sha256:2aacc3c704d4f74b27e2a39ac838ac9019c0b008bbbfff673b541a3a75ee1579}
+    image: ${NOCODB_IMAGE:-nocodb/nocodb:2026.11.0@sha256:f843d5aa8daa3bf6556a2e5ef210658af1b3c2103fba59010fb000cbdb770759}
     user: 1000:1000
     read_only: true
     tmpfs:
@@ -254,7 +254,7 @@ services:
       options:
         max-size: 10m
         max-file: '3'
-    image: ${NOCODB_IMAGE:-nocodb/nocodb:2026.08.1@sha256:2aacc3c704d4f74b27e2a39ac838ac9019c0b008bbbfff673b541a3a75ee1579}
+    image: ${NOCODB_IMAGE:-nocodb/nocodb:2026.11.0@sha256:f843d5aa8daa3bf6556a2e5ef210658af1b3c2103fba59010fb000cbdb770759}
     user: 1000:1000
     read_only: true
     command:
